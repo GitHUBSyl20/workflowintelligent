@@ -1,24 +1,31 @@
 # Workflow Intelligent
 
-> Sylvain Magana, consultant IA et automatisation indépendant, accompagne les TPE et PME : diagnostic IA, prototypes, agents IA connectés aux outils métier, automatisation de workflows et formation IA générative. Basé à Caluire-et-Cuire (Lyon), intervient en Auvergne-Rhône-Alpes et à distance en France.
+> Sylvain Magana, consultant indépendant en IA et automatisation basé à Caluire-et-Cuire, près de Lyon. Il accompagne les TPE et PME de Lyon et d'Auvergne-Rhône-Alpes, sur place ou à distance : audit IA, automatisation des processus, applications métier sur mesure et formation IA en entreprise. Un seul interlocuteur, du diagnostic au déploiement, et rien d'important ne part sans la validation du client.
 
 Le site est en français. Les prix sont indiqués hors taxes.
 
-## Offres
+## Pages principales
 
-- [Solutions IA et automatisation](https://www.workflowintelligent.fr/automatisation-processus): réduire les saisies et tâches manuelles, exploiter les informations internes, du diagnostic au déploiement.
-- [Audit IA et automatisation](https://www.workflowintelligent.fr/audit-ia): diagnostic IA et automatisation à 690 € HT (entretien de 1 h 30, analyse de deux à trois processus, pistes priorisées, restitution), déduit d'un projet de 3 000 € HT ou plus signé dans les 60 jours ; puis prototype, mise en service et accompagnement sur devis.
-- [Formations IA](https://www.workflowintelligent.fr/formation-ia-lyon): formations-action IA générative de 3 h 30 ou d'une journée en binômes sur les cas de travail réels de l'équipe, chaque participant repart avec un livrable métier ; 12 participants maximum, à partir de 590 € HT ; présentiel à Lyon et en Auvergne-Rhône-Alpes, distanciel possible.
-- [Test IA express](https://www.workflowintelligent.fr/test-ia): 8 questions pour situer un besoin (chat, assistant, automatisation, workflow IA ou agent). Gratuit, sans inscription.
+- [Accueil : consultant IA à Lyon](https://www.workflowintelligent.fr/): méthode en quatre temps (identifier, prototyper, déployer, former), exemples de workflows, missions réalisées.
+- [Automatisation des processus et IA à Lyon](https://www.workflowintelligent.fr/automatisation-processus): automatisation des processus, connexion des outils, agents IA quand c'est justifié, application métier sur mesure, déploiement par étapes.
+- [Formation IA à Lyon](https://www.workflowintelligent.fr/formation-ia-lyon): formations-action de 3h30 (dès 590 € HT) ou d'une journée (1 090 € HT), 12 participants maximum, finançables par l'OPCO via un organisme partenaire certifié Qualiopi.
+- [Audit IA pour TPE et PME](https://www.workflowintelligent.fr/audit-ia): audit à prix fixe de 690 € HT sur deux à trois processus, livré sous 5 à 7 jours, déduit d'un projet de 3 000 € HT ou plus signé dans les 60 jours.
+- [À propos de Sylvain Magana](https://www.workflowintelligent.fr/a-propos): docteur en science des matériaux, développeur et consultant, certifications Make.
+- [Contact et devis](https://www.workflowintelligent.fr/contact-devis): premier échange gratuit de 30 minutes.
 
-## À propos et contact
+## Outils
 
-- [À propos](https://www.workflowintelligent.fr/a-propos): parcours, missions et certifications de Sylvain Magana.
-- [Contact et demande de diagnostic](https://www.workflowintelligent.fr/contact-devis): contact@workflowintelligent.fr
+- [Test IA express](https://www.workflowintelligent.fr/test-ia): 8 questions pour situer un besoin entre chat, automatisation et agent IA. Gratuit, sans inscription.
+- [Projets et créations](https://www.workflowintelligent.fr/produits-experimentations): applications musicales web et mobiles conçues par Sylvain Magana.
+
+## Contact
+
+- Email : contact@workflowintelligent.fr
+- Téléphone : 06 70 09 29 41
 - [LinkedIn](https://www.linkedin.com/in/sylvainmagana)
+- Zone : Lyon, Auvergne-Rhône-Alpes, et à distance partout en France
 
 ## Optional
 
-- [Projets et créations](https://www.workflowintelligent.fr/produits-experimentations): applications musicales web et mobiles.
 - [Mentions légales](https://www.workflowintelligent.fr/mentions-legales)
 - [Conditions générales](https://www.workflowintelligent.fr/conditions-generales)
