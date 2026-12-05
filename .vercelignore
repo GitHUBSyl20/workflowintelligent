@@ -5,3 +5,6 @@ docs
 debug-assets.js
 temp_replace.py
 .cursor
+
+# Notes internes (reprises, SEO, traductions) : jamais publiees.
+*.md
