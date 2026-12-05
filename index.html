@@ -442,6 +442,23 @@ p.eyebrow{color:var(--o)!important}
 .mnav ul a[aria-current]::before{background:var(--o)}
 .mnav .btn{display:flex;justify-content:center;width:100%}
 @keyframes faqIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px;max-width:900px;margin-left:auto;margin-right:auto}
+#faq .sec-head{margin-left:auto;margin-right:auto;text-align:center}
+.faq details{background:#fff;border:1.5px solid var(--line);border-radius:14px;transition:box-shadow .4s,border-color .4s}
+.faq details:hover,.faq details[open]{box-shadow:var(--glow);border-color:var(--o)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 24px;font-weight:700;font-size:17.5px;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;position:relative;width:26px;height:26px;border-radius:50%;border:3px solid var(--o);transition:.35s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:2.5px;margin:-1.25px 0 0 -5px;background:var(--o);border-radius:2px;transition:.35s}
+.faq summary i::after{transform:rotate(90deg)}
+.faq details[open] summary i{background:var(--o)}
+.faq details[open] summary i::before,.faq details[open] summary i::after{background:#fff}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq .ans{padding:0 24px 22px;color:var(--mute);font-size:16px}
+.faq .ans a{color:var(--o);font-weight:700}
+.faq details[open] .ans{animation:faqIn .4s ease}
 @media (max-width:980px){.burger{display:flex}.nav .wrap > .btn{margin-left:auto}}
 @media (max-width:620px){.nav .wrap > .btn{display:none}}
 
@@ -467,6 +484,62 @@ html::-webkit-scrollbar-track{background:var(--bg-2)}
 html::-webkit-scrollbar-thumb{background:var(--o);border-radius:10px;border:3px solid var(--bg-2)}
 html::-webkit-scrollbar-thumb:hover{background:var(--o-ink)}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que fait un consultant IA et automatisation pour une TPE ou une PME ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il repère les tâches qui prennent du temps (saisies en double, recherches d'informations, comptes rendus), choisit avec vous celles qui valent la peine d'être automatisées, puis les construit dans vos outils et forme votre équipe. Je travaille seul, de l'audit à la mise en service, et rien d'important ne part sans votre validation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Par où commencer avec l'IA quand on n'a pas de cas d'usage précis ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Par un audit IA : à prix fixe (690 € HT), il porte sur deux à trois processus et livre des recommandations écrites sous 5 à 7 jours. Si vous hésitez encore sur le type de solution, le test express vous situe en 8 questions et deux minutes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'IA agit-elle à ma place, sans que je le sache ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Les workflows que je conçois s'arrêtent avant toute action sensible : l'envoi d'une relance, par exemple, attend que vous l'ayez relue et validée. Vous pouvez aussi la mettre de côté, et rien ne part."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien coûte une intervention ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'audit IA est à 690 € HT, prix fixe. Les formations démarrent à 590 € HT la demi-journée et 1 090 € HT la journée, et peuvent être prises en charge par votre OPCO. Les prototypes, la mise en service et le suivi font chacun l'objet d'un devis séparé : vous décidez à chaque étape."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Intervenez-vous seulement à Lyon ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les rendez-vous et les formations ont lieu en présentiel à Lyon et en Auvergne-Rhône-Alpes. Le premier échange de 30 minutes est gratuit, et l'audit comme les automatisations peuvent se mener à distance, pour des entreprises situées partout en France."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qui travaille concrètement sur mon projet ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Moi seul : Sylvain Magana, consultant indépendant et développeur. Je suis docteur en science des matériaux, formé au développement logiciel (environ 1 700 h) puis à l'IA et à l'automatisation (environ 145 h), certifié Make, et je mène des projets numériques depuis 2019. Mon parcours en détail."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -510,6 +583,7 @@ html::-webkit-scrollbar-thumb:hover{background:var(--o-ink)}
     <li><a href="#preuves"><i></i><span>Missions</span></a></li>
     <li><a href="#test"><i></i><span>Test express</span></a></li>
     <li><a href="#offres"><i></i><span>Offres</span></a></li>
+    <li><a href="#faq"><i></i><span>Questions</span></a></li>
     <li><a href="#contact"><i></i><span>Contact</span></a></li>
   </ol>
 </nav>
@@ -618,7 +692,7 @@ html::-webkit-scrollbar-thumb:hover{background:var(--o-ink)}
   <div class="wrap">
     <div class="sec-head sec-head-wide rv">
       <p class="eyebrow">Une méthode en quatre temps</p>
-      <h2>On vérifie que ça vaut le coup <em>avant</em> de construire.</h2>
+      <h2>Consultant IA et automatisation : on vérifie <em>avant</em> de construire.</h2>
     </div>
     <div class="steps" id="steps" data-reveal>
       <article class="step card rv"><span class="num">01</span><h3>Identifier</h3><p>Un diagnostic de vos processus pour repérer ce qui mérite d'être automatisé, et ce qui n'en vaut pas la peine.</p></article>
@@ -634,7 +708,7 @@ html::-webkit-scrollbar-thumb:hover{background:var(--o-ink)}
   <div class="wrap">
     <div class="sec-head sec-head-wide rv">
       <p class="eyebrow">Ils m'ont fait confiance</p>
-      <h2>Du concret, chez de <em>vraies entreprises.</em></h2>
+      <h2>Intelligence artificielle pour PME : du concret, chez de <em>vraies entreprises.</em></h2>
     </div>
     <div class="grid">
       <div class="stats">
@@ -680,12 +754,30 @@ html::-webkit-scrollbar-thumb:hover{background:var(--o-ink)}
   <div class="wrap">
     <div class="sec-head sec-head-wide rv">
       <p class="eyebrow">Les offres</p>
-      <h2>Du diagnostic à la <em>montée en compétence.</em></h2>
+      <h2>IA pour PME : du diagnostic à la <em>montée en compétence.</em></h2>
     </div>
     <div class="offers">
       <a class="offer card rv" href="audit-ia.html"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Diagnostic IA et automatisation</h3><p>Ce qui vaut le coup chez vous, et son tarif.</p><span class="go">Découvrir <span>→</span></span></a>
       <a class="offer card rv" href="automatisation-processus.html"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></div><h3>Prototypes, agents IA et automatisations</h3><p>Des solutions reliées à vos outils, puis un accompagnement.</p><span class="go">Découvrir <span>→</span></span></a>
       <a class="offer card rv" href="formation-ia-lyon.html"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><h3>Formation IA</h3><p>Pour que vos équipes pilotent les usages.</p><span class="go">Découvrir <span>→</span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">FAQ</p>
+      <h2>Questions <em>fréquentes</em></h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Que fait un consultant IA et automatisation pour une TPE ou une PME ?<i aria-hidden="true"></i></summary><div class="ans">Il repère les tâches qui prennent du temps (saisies en double, recherches d'informations, comptes rendus), choisit avec vous celles qui valent la peine d'être automatisées, puis les construit dans vos outils et forme votre équipe. Je travaille seul, de l'audit à la mise en service, et rien d'important ne part sans votre validation.</div></details>
+      <details><summary>Par où commencer avec l'IA quand on n'a pas de cas d'usage précis ?<i aria-hidden="true"></i></summary><div class="ans">Par un <a href="audit-ia.html">audit IA</a> : à prix fixe (690 € HT), il porte sur deux à trois processus et livre des recommandations écrites sous 5 à 7 jours. Si vous hésitez encore sur le type de solution, le <a href="test-ia.html">test express</a> vous situe en 8 questions et deux minutes.</div></details>
+      <details><summary>L'IA agit-elle à ma place, sans que je le sache ?<i aria-hidden="true"></i></summary><div class="ans">Non. Les workflows que je conçois s'arrêtent avant toute action sensible : l'envoi d'une relance, par exemple, attend que vous l'ayez relue et validée. Vous pouvez aussi la mettre de côté, et rien ne part.</div></details>
+      <details><summary>Combien coûte une intervention ?<i aria-hidden="true"></i></summary><div class="ans">L'audit IA est à 690 € HT, prix fixe. Les formations démarrent à 590 € HT la demi-journée et 1 090 € HT la journée, et peuvent être prises en charge par votre OPCO. Les prototypes, la mise en service et le suivi font chacun l'objet d'un devis séparé : vous décidez à chaque étape.</div></details>
+      <details><summary>Intervenez-vous seulement à Lyon ?<i aria-hidden="true"></i></summary><div class="ans">Les rendez-vous et les formations ont lieu en présentiel à Lyon et en Auvergne-Rhône-Alpes. Le premier échange de 30 minutes est gratuit, et l'audit comme les automatisations peuvent se mener à distance, pour des entreprises situées partout en France.</div></details>
+      <details><summary>Qui travaille concrètement sur mon projet ?<i aria-hidden="true"></i></summary><div class="ans">Moi seul : Sylvain Magana, consultant indépendant et développeur. Je suis docteur en science des matériaux, formé au développement logiciel (environ 1 700 h) puis à l'IA et à l'automatisation (environ 145 h), certifié Make, et je mène des projets numériques depuis 2019. <a href="a-propos.html">Mon parcours en détail</a>.</div></details>
     </div>
   </div>
 </section>
@@ -696,7 +788,7 @@ html::-webkit-scrollbar-thumb:hover{background:var(--o-ink)}
     <div class="band rv">
       <svg class="bg" viewBox="0 0 250 310" style="color:#fff" aria-hidden="true"><use href="#neurons"/></svg>
       <div>
-        <h2>Par où commencer ?</h2>
+        <h2>Audit IA : par où commencer ?</h2>
         <p>Environ 2 h de votre temps, des recommandations livrées sous 5 à 7 jours. Le diagnostic suffit à savoir ce qui vaut le coup d'automatiser chez vous, et ce qui n'en vaut pas la peine.</p>
       </div>
       <a class="btn" href="contact-devis.html">Parler de mon projet <span class="ar" aria-hidden="true">→</span></a>
